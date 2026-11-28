@@ -1,9 +1,0 @@
-先关掉杀毒软件和许可证       用 UltraISO 加载升级文件到虚拟盘，打开我的电脑，点虚拟盘里面的升级安装包，批处理完以后，替换_SolidSQUAD_破解文件到安装文件
-
-
-另外，特别提示不管是哪个UG版本、UG补丁升级，都要求电脑中的环境变量指向你所要升级的UG版本。
-UG4个主要变量：
- UGII_LANG=simpl_chinese    这个是软件语言变量
- UGS_LICENSE_SERVER=28000@你的计算机名 UG4.0以下版本为27000@ 这个是许可证服务器变量
- UGII_BASE_DIR=D:\NX8.5
- UGII_ROOT_DIR=D:\NX8.5\UGII\
